@@ -11,4 +11,8 @@ export const users = {
     username: 'wrong_user',
     password: 'wrong_pass',
   },
+  problem_user:{
+    username: 'problem_user',
+    password: 'secret_sauce',
+  },
 };
