@@ -1,5 +1,7 @@
 # Sauce Demo Automation
 
+[![Playwright Tests](https://github.com/MiguelGuedes1/playwright_sauce-demo-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/MiguelGuedes1/playwright_sauce-demo-automation/actions/workflows/playwright.yml)
+
 End-to-end test automation project for [SauceDemo](https://www.saucedemo.com) built with Playwright and JavaScript. Covers authentication, cart management, and checkout flows with a CI/CD pipeline via GitHub Actions.
 
 ---
